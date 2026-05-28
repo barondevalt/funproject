@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="#tX5,:E^=wl:J`j%*!i^" x="0" y="0"></block><block type="device_forever" id="sqaN#v_`W%p9M1IuYl2i" x="205" y="0"></block><block type="pxt-on-start" id="A(@2q^A0x|$[e]fLtXA|" disabled-reasons="pxt_automatic_disabled" x="842" y="262"></block><block type="MiniCar_LineTracking" id=";^C(+=XtBQxkJx/_c/1*" disabled-reasons="pxt_automatic_disabled" x="417" y="357"></block><block type="device_button_event" id="JR_)mUtRY/NYTfTd+oEx" x="1248" y="323"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="music_playable_play_default_bkg" id="%R(.DL:Joo=4NUVCvcNz"><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="device_builtin_melody_playable" id="1^7L6hKDb.N~t1:8t|7]"><field name="melody">Melodies.Nyan</field></shadow></value><next><block type="controls_repeat_ext" id="]dYEX;J82**5UR:2j.CB"><value name="TIMES"><shadow type="math_whole_number" id="C9(`Ueio-8#%,lnx!hOn"><field name="NUM">10000</field></shadow></value><statement name="DO"><block type="device_show_leds" id="Mz,m%In)v_Kes^iS,;Qo"><field name="LEDS">`
+        # # # # # 
+        # . . . . 
+        # # # # # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_show_leds" id="pP7/c05]^1n]Fr^up.h#"><field name="LEDS">`
+        # # # # # 
+        . . . . # 
+        . . . . # 
+        . . . . # 
+        . . . . #
+        `</field></block></next></block></statement></block></next></block></statement></block></xml>
